@@ -1,5 +1,7 @@
 # Nehal Azzam — Digital Business Card & Portfolio Hub
 
+![Nehal Azzam — Digital Business Card and Portfolio Hub project cover](docs/images/project-cover.png)
+
 A personal branding website that brings Nehal Mohamed Azzam’s professional profile, selected marketing projects, and contact options into one shareable page.
 
 **[View the live card](https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/)** · **[Explore the source](https://github.com/nehalmohamedazzam-ctrl/nehal-digital-card)**
@@ -9,6 +11,21 @@ A personal branding website that brings Nehal Mohamed Azzam’s professional pro
 The card presents Nehal’s current focus in **Digital & Performance Marketing, Marketing Strategy, Media Planning, and E-commerce**. It connects visitors to selected work and provides direct ways to make contact or download a contact file.
 
 This is a personal branding and digital experience project. It demonstrates how professional positioning, visual identity, content hierarchy, and practical interactions can come together in a compact website.
+
+## Interface preview
+
+<table>
+  <tr>
+    <th>Profile & contact</th>
+    <th>Selected marketing projects</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/profile-contact.jpg" alt="Nehal Azzam profile, professional introduction, and contact actions" width="360"></td>
+    <td valign="top"><img src="docs/images/selected-projects.jpg" alt="ZAFEER, AdPilot AI, and AI and Media Buying project links" width="360"></td>
+  </tr>
+</table>
+
+The cover is a presentation mockup based on the interface. The two previews above are cropped screenshots of the published site, captured on 28 December 2026 in desktop Chrome. They document the existing card layout; they do not constitute mobile-device testing.
 
 ## The problem
 
@@ -75,7 +92,12 @@ There is no backend, database, package manifest, or build step in the current so
 ```text
 nehal-digital-card/
 ├── index.html   # Markup, custom styles, configuration, and interactions
-└── README.md    # Project overview, features, and setup
+├── README.md    # Project overview, features, and setup
+└── docs/
+    └── images/
+        ├── project-cover.png
+        ├── profile-contact.jpg
+        └── selected-projects.jpg
 ```
 
 ## Run locally
@@ -114,14 +136,12 @@ The review did not verify contact import on a physical phone, native sharing on 
 
 ## Planned improvements
 
-- Add authentic screenshots and a short walkthrough of the live interface.
+- Record a short walkthrough of the live interface.
 - Add a meta description, canonical URL, favicon, and social sharing metadata/image.
 - Replace the Tailwind Play CDN with a generated static stylesheet or equivalent local CSS before treating this as a production-ready implementation. [Tailwind’s guidance](https://v3.tailwindcss.com/docs/installation/play-cdn).
 - Host an optimized portrait within the repository and specify image dimensions.
 - Review the order of portfolio and contact actions for recruiter-focused visits.
 - Validate mobile layouts, keyboard navigation, text contrast, contact importing, sharing, and public project access.
-
-Screenshots are not included in this version of the documentation. Add image embeds after the corresponding files exist in the repository.
 
 ## Project ownership and scope
 
