@@ -49,6 +49,8 @@ A professional introduction can become fragmented across social profiles, projec
 | Share Card | Uses the Web Share API when available; otherwise attempts clipboard copying in a secure context |
 | Contact destinations | WhatsApp, LinkedIn, email, and a Google Maps search for New Cairo |
 | Portfolio navigation | An in-page link to the selected projects section |
+| Link previews | Open Graph and Twitter Card metadata using the project cover |
+| Browser identity | Local SVG favicon matching the site palette |
 | Accessibility foundations | Semantic sections, image alternative text, visible keyboard focus styles, and an accessible status region |
 | Reduced motion | Disables smooth scrolling and control transitions when reduced motion is requested |
 
@@ -93,6 +95,8 @@ There is no backend, database, package manifest, or build step in the current so
 nehal-digital-card/
 ├── index.html   # Markup, custom styles, configuration, and interactions
 ├── README.md    # Project overview, features, and setup
+├── assets/
+│   └── favicon.svg
 └── docs/
     └── images/
         ├── project-cover.png
@@ -119,6 +123,14 @@ Open `http://localhost:8000` in a browser. Python 3 is required for this server 
 3. Update the vCard name components and address in the Save Contact handler if those details change.
 4. Check the visible profile and downloaded contact file together: some values are maintained in separate places.
 
+## Sharing the live card
+
+Use the live HTTPS URL to share the card:
+
+https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/
+
+The page provides a title, description, canonical URL, and Open Graph and Twitter Card metadata. The social image uses the project cover already stored in this repository. Individual platforms decide when to fetch or refresh previews, so previously shared links may continue to show cached information. Platform-rendered previews have not been independently verified.
+
 ## Deployment
 
 The current site is available through GitHub Pages at the live link above. There is no application build command. The active Pages publishing source should be checked in the repository settings before changing the deployment configuration.
@@ -137,7 +149,6 @@ The review did not verify contact import on a physical phone, native sharing on 
 ## Planned improvements
 
 - Record a short walkthrough of the live interface.
-- Add a meta description, canonical URL, favicon, and social sharing metadata/image.
 - Replace the Tailwind Play CDN with a generated static stylesheet or equivalent local CSS before treating this as a production-ready implementation. [Tailwind’s guidance](https://v3.tailwindcss.com/docs/installation/play-cdn).
 - Host an optimized portrait within the repository and specify image dimensions.
 - Review the order of portfolio and contact actions for recruiter-focused visits.
