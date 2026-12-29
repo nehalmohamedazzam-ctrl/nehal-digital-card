@@ -6,6 +6,10 @@ A personal branding website that brings Nehal Mohamed Azzam’s professional pro
 
 **[View the live card](https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/)** · **[Explore the source](https://github.com/nehalmohamedazzam-ctrl/nehal-digital-card)**
 
+## Full marketing portfolio
+
+**[Explore Nehal’s Digital & Performance Marketing portfolio](https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/portfolio/)** — personal background, skills, five case studies, ZAFEER film, selected training, and contact links. See [portfolio documentation](portfolio/README.md).
+
 ## Overview
 
 The card presents Nehal’s current focus in **Digital & Performance Marketing, Marketing Strategy, Media Planning, and E-commerce**. It connects visitors to selected work and provides direct ways to make contact or download a contact file.
@@ -48,7 +52,7 @@ A professional introduction can become fragmented across social profiles, projec
 | Save Contact | Generates a downloadable `.vcf` file using vCard 3.0 |
 | Share Card | Uses the Web Share API when available; otherwise attempts clipboard copying in a secure context |
 | Contact destinations | WhatsApp, LinkedIn, email, and a Google Maps search for New Cairo |
-| Portfolio navigation | An in-page link to the selected projects section |
+| Portfolio navigation | Header link to the full Digital & Performance Marketing portfolio |
 | Link previews | Open Graph and Twitter Card metadata using the project cover |
 | Browser identity | Local SVG favicon matching the site palette |
 | Accessibility foundations | Semantic sections, image alternative text, visible keyboard focus styles, and an accessible status region |
@@ -95,6 +99,7 @@ There is no backend, database, package manifest, or build step in the current so
 nehal-digital-card/
 ├── index.html   # Markup, custom styles, configuration, and interactions
 ├── README.md    # Project overview, features, and setup
+├── portfolio/   # Full marketing portfolio, case studies, assets, and generator
 ├── assets/
 │   └── favicon.svg
 └── docs/
