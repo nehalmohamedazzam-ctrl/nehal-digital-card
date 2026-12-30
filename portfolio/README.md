@@ -14,7 +14,7 @@ A personal portfolio connecting commercial experience in online fashion retail w
 - Bejama For You: real online retail experience and commercial decision-making.
 - AI & Media Buying: a seven-page educational magazine and its editorial process.
 - Mercado Mall: a client discovery sample covering briefing and information needs.
-- Selected training, achievements, Behance, and professional contact links.
+- Selected training, achievements, and professional contact links.
 
 Each case study explains the challenge, contribution, key decisions, deliverables, and scope. Educational scenarios and prototype data are identified in context. No campaign results are implied by planning targets or fictional examples.
 
