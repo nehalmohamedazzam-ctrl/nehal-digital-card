@@ -42,6 +42,6 @@ The site was reviewed in desktop Chrome. Local responsive checks covered widths 
 
 ## Credits and ownership
 
-Personal portfolio by **Nehal Mohamed Azzam**. ChatGPT assisted with structure, wording, design, and implementation under Nehal's direction and review. Project-specific contributions and tools are described on their pages. The portfolio uses existing project assets.
+Personal portfolio by **Nehal Mohamed Azzam**. ChatGPT assisted with structure, wording, design, and implementation under Nehal's direction and review. Project-specific contributions and tools are described on their pages. The portfolio uses existing project assets. ZAFEER’s portfolio cover was adapted with AI assistance to match the site’s navy, ivory, and gold palette.
 
 The repository does not grant a reuse license for Nehal's portrait, personal identity, or project assets.
