@@ -8,7 +8,7 @@ A personal branding website that brings Nehal Mohamed Azzam’s professional pro
 
 ## Full marketing portfolio
 
-**[Explore Nehal’s Digital & Performance Marketing portfolio](https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/portfolio/)** — personal background, skills, five case studies, ZAFEER film, selected training, and contact links. See [portfolio documentation](portfolio/README.md).
+**[Explore Nehal’s Digital & Performance Marketing portfolio](https://nehalmohamedazzam-ctrl.github.io/nehal-digital-card/portfolio/)** — personal background, skills, six case studies, ZAFEER film, selected training, and contact links. See [portfolio documentation](portfolio/README.md).
 
 ## Overview
 

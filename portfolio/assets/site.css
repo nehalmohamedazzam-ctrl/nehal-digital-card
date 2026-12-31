@@ -20,3 +20,6 @@
 .support-card>div{padding:26px;display:flex;flex-direction:column;flex:1}
 .support-card>div>.text-link{margin-top:auto;align-self:flex-start}
 @media(max-width:720px){.support-card>div{padding:23px}}
+
+/* Preserve the complete NAJM brand mark in the project preview. */
+.project-visual.najm{background:#090b0e}.project-visual.najm img{object-fit:contain;object-position:center;padding-top:28px}

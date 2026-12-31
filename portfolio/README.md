@@ -10,6 +10,7 @@ A personal portfolio connecting commercial experience in online fashion retail w
 
 - Personal introduction, background, skills, and interests.
 - ZAFEER: educational brand strategy and launch planning, with a completed brand film produced and edited by Nehal Mohamed Azzam.
+- NAJM Store: practical e-commerce activity on Cezma, covering product listings, customer communication, and real order follow-up.
 - AdPilot AI: a working marketing workspace prototype, shown with fictional demo data.
 - Bejama For You: real online retail experience and commercial decision-making.
 - AI & Media Buying: a seven-page educational magazine and its editorial process.
@@ -26,7 +27,7 @@ The site is static and hosted on GitHub Pages. The portrait is externally hosted
 
 ## Files
 
-`index.html` is the homepage. `projects/` contains five case studies, and `assets/` contains styles, scripts, project visuals, the social preview, and the magazine PDF. `build.py` contains the page content and generates the HTML using Python's standard library.
+`index.html` is the homepage. `projects/` contains six case studies, and `assets/` contains styles, scripts, project visuals, the social preview, and the magazine PDF. `build.py` contains the page content and generates the HTML using Python's standard library.
 
 From the repository root, regenerate pages with:
 
